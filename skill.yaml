@@ -1,0 +1,5 @@
+name: "celebrity_photo_merge"
+title: "Celebrity Photo Merge"
+description: "Merge a personal photo and a celebrity photo into labeled AI same-frame keepsake images with identity preservation, scene templates, quality checks, prompts, and social copy."
+category: "Work and knowledge"
+include_in_prompt: true
