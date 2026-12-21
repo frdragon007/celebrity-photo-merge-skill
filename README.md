@@ -1,5 +1,23 @@
 # 《同框》Celebrity Photo Merge Skill
 
+## 适合场景
+粉丝纪念照、演唱会/红毯/发布会同框、头像壁纸封面。不冒充真实合影，不做代言带货和亲密暧昧合成。
+
+## 怎么安装
+```bash
+git clone https://github.com/frdragon007/celebrity-photo-merge-skill.git
+python3 scripts/build_prompt.py --list-scenes
+```
+
+## 示例输出
+> 用《同框》Skill，把我和这张明星照合成演唱会后台合影，三版各一张。
+
+或 `python3 scripts/build_prompt.py --scene concert-backstage` 输出中文提示词。
+
+[示例图位置：三版同框对照，待补真实图]
+
+---
+
 把一张个人照片和一张明星照片，合成一张 **AI 同框纪念照**。
 
 它不是普通换脸工具。它固化了一套完整流程：输入照片检查、身份保留、场景选择、比例与光线统一、三版交付、质检重做，以及发布文案和 AI 生成标注。
